@@ -67,9 +67,10 @@ h1 .sub{display:block; font-size:.5em; color:var(--teal); margin-top:6px; letter
 .btn.brick{background:var(--brick)}
 
 /* route strip */
-.route{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:4px 0 8px; font-weight:900; font-size:1.1rem}
-.route .stop{background:var(--sky); color:var(--teal-dark); padding:8px 16px; border-radius:999px}
-.route .arr{color:var(--brick); font-size:1.3rem}
+.route{display:flex; flex-wrap:wrap; align-items:center; gap:10px 8px; margin:4px 0 8px; font-weight:900; font-size:1.1rem; line-height:1.2}
+.route .r-stop{background:var(--sky); color:var(--teal-dark); padding:10px 18px; border-radius:999px; display:inline-flex; align-items:center}
+.route .arr{display:inline-flex; align-items:center; justify-content:center; color:var(--brick); flex:0 0 auto; line-height:0}
+.route .arr svg{display:block; width:26px; height:16px}
 
 /* stop cards */
 .stop{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; margin-bottom:26px}
@@ -152,12 +153,12 @@ footer{margin-top:44px; border-top:2px solid var(--line); padding:28px 0 44px; t
   <div class="wrap">
     <h2>今天這樣走</h2>
     <div class="route" aria-label="路線順序">
-      <span class="stop">民俗文物館</span><span class="arr">→</span>
-      <span class="stop">桂花巷</span><span class="arr">→</span>
-      <span class="stop">午餐</span><span class="arr">→</span>
-      <span class="stop">天后宮・老街</span><span class="arr">→</span>
-      <span class="stop">龍山寺</span><span class="arr">→</span>
-      <span class="stop">下午茶</span>
+      <span class="r-stop">民俗文物館</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M16 2l6 6-6 6"/></svg></span>
+      <span class="r-stop">桂花巷</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M16 2l6 6-6 6"/></svg></span>
+      <span class="r-stop">午餐</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M16 2l6 6-6 6"/></svg></span>
+      <span class="r-stop">天后宮・老街</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M16 2l6 6-6 6"/></svg></span>
+      <span class="r-stop">龍山寺</span><span class="arr" aria-hidden="true"><svg viewBox="0 0 26 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h20M16 2l6 6-6 6"/></svg></span>
+      <span class="r-stop">下午茶</span>
     </div>
   </div>
 </section>
